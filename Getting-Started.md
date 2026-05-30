@@ -1,5 +1,3 @@
-# Getting Started
-
 To create your own missions, you first need to set up your own script. This wiki will guide you through the entire process step by step. Start by creating your script and preparing the following folder structure:
 
 
