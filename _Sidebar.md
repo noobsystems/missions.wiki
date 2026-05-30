@@ -1,4 +1,4 @@
-- Getting Started
+- [Getting Started](https://github.com/noobsystems/missions/wiki/Getting-Started)
 - Missions
     - Tasks
     - Equipment
