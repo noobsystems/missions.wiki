@@ -1,6 +1,6 @@
 - [Getting Started](https://github.com/noobsystems/missions/wiki/Getting-Started)
 - [Mission](https://github.com/noobsystems/missions/wiki/Mission)
 - [Task](https://github.com/noobsystems/missions/wiki/Task)
-    - [Higher-level tasks](https://github.com/noobsystems/missions/wiki/Higher%E2%80%90level-task)
-    - [Concrete tasks](https://github.com/noobsystems/missions/wiki/Concrete-task)
+    - [Higher-level task](https://github.com/noobsystems/missions/wiki/Higher%E2%80%90level-task)
+    - [Concrete task](https://github.com/noobsystems/missions/wiki/Concrete-task)
 - [Equipment]()
