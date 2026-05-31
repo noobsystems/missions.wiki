@@ -15,7 +15,7 @@ Mission:new(data)
 
 * data: `table`
     * name: `string`
-    * tasks: [`Task[]`](https://)
+    * tasks: [`Task[]`](https://github.com/noobsystems/missions/wiki/Task)
     The list of sub-tasks, i.e. the actual steps/activities a player has to perform to complete the mission
     * icon?: `string`
     https://fontawesome.com/search
