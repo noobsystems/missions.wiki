@@ -1,12 +1,7 @@
-### [Getting Started](https://github.com/noobsystems/missions/wiki/Getting-Started)
+- [Getting Started](https://github.com/noobsystems/missions/wiki/Getting-Started)
+- [Mission](https://github.com/noobsystems/missions/wiki/Mission)
 
-resources/  
-├── [missions/](https://github.com/noobsystems/missions)  
-└── your-script/  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [fxmanifest.lua](#fxmanifest.lua)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [shared.lua](#)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Missions:new({  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tasks = {}  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;})  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── client/  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── server/  
+Tasks can be differentiated into higher-level and concrete tasks:
+- [Higher-level tasks]()
+- [Concrete tasks]()
+- [Equipment]()
