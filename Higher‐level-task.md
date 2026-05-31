@@ -1,4 +1,4 @@
-Like [missions](#), there are multiple different composite tasks, which are higher-level tasks consisting of sub-tasks.
+Like [missions](https://github.com/noobsystems/missions/wiki/Mission), there are multiple different composite tasks, which are higher-level tasks consisting of sub-tasks.
 
 ### CompositeTask
 A CompositeTask is the most simple higher-level task that requires the player to execute all sub-tasks once in order they are defined.
@@ -11,12 +11,12 @@ CompositeTask:new(data)
     :withRewards(rewards)
 ```
 * data: `table`
-    * tasks: [`Task[]`](#)
+    * tasks: [`Task[]`](https://github.com/noobsystems/missions/wiki/Task)
     * description?: `string`
 * equipment: [`Equipment[]`](#)
 * rewards: [`Rewards[]`](#)
 
-Return: instance of [`CompositeTask`](#CompositeTask) extends [`Task`](#)
+Return: instance of [`CompositeTask`](#CompositeTask) extends [`Task`](https://github.com/noobsystems/missions/wiki/Task)
 
 
 ### TaskRepeater
@@ -30,13 +30,13 @@ TaskRepeater:new(data)
     :withRewards(rewards)
 ```
 * data: `table`
-    * tasks: [`Task[]`](#)
+    * tasks: [`Task[]`](https://github.com/noobsystems/missions/wiki/Task)
     * count?: `number`
     * description?: `string`
 * equipment: [`Equipment[]`](#)
 * rewards: [`Rewards[]`](#)
 
-Return: instance of [`TaskRepeater`](#TaskRepeater) extends [`CompositeTask`](#CompositeTask), [`Task`](#)
+Return: instance of [`TaskRepeater`](#TaskRepeater) extends [`CompositeTask`](#CompositeTask), [`Task`](https://github.com/noobsystems/missions/wiki/Task)
 
 
 ### TaskDispatcher
@@ -51,12 +51,12 @@ TaskDispatcher:new(data)
     :withRewards(rewards)
 ```
 * data: `table`
-    * tasks: `Task[]`
+    * tasks: [`Task[]`](https://github.com/noobsystems/missions/wiki/Task)
     * description?: `string`
 * equipment: [`Equipment[]`](#)
 * rewards: [`Rewards[]`](#)
 
-Return: instance of [`TaskDispatcher`](#TaskDispatcher) extends [`CompositeTask`](#CompositeTask), [`Task`](#)
+Return: instance of [`TaskDispatcher`](#TaskDispatcher) extends [`CompositeTask`](#CompositeTask), [`Task`](https://github.com/noobsystems/missions/wiki/Task)
 
 
 ### ParallelTaskStarter
@@ -70,9 +70,9 @@ ParallelTaskStarter:new(data)
     :withRewards(rewards)
 ```
 * data: `table`
+    * tasks: [`Task[]`](https://github.com/noobsystems/missions/wiki/Task)
     * description?: `string`
-    * tasks: `Task[]`
 * equipment: [`Equipment[]`](#)
 * rewards: [`Rewards[]`](#)
 
-Return: instance of [`ParallelTaskStarter`](#ParallelTaskStarter) extends [`CompositeTask`](#CompositeTask), [`Task`](#)
+Return: instance of [`ParallelTaskStarter`](#ParallelTaskStarter) extends [`CompositeTask`](#CompositeTask), [`Task`](https://github.com/noobsystems/missions/wiki/Task)
