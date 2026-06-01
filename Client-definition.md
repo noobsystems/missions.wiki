@@ -1,4 +1,4 @@
-Create a new file inside the client/ dictionary, e.g. YourTask.lua
+Create a new file inside the `client/` dictionary, e.g. `YourTask.lua`
 
 ```lua
 -- client/YourTask.lua
