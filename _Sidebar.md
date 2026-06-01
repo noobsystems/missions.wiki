@@ -9,5 +9,6 @@
     - [Concrete task](https://github.com/noobsystems/missions/wiki/Concrete-task)
         - [Client definition](https://github.com/noobsystems/missions/wiki/Client-definition)
         - [Server definition](https://github.com/noobsystems/missions/wiki/Server-definition)
+- [Session]()
 - [Equipment]()
 - [Reward]()
