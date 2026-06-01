@@ -1,5 +1,11 @@
-To create your own missions, you first need to set up your own script. This wiki will guide you through the entire process step by step. Start by creating your script and preparing the following folder structure:
+To create your own Mission, you first need to set up your own script. This wiki will guide you through the entire process step by step. Start by creating your script and preparing the following folder structure:
 
+1. Create your script and prepare the following folder structure
+2. Register a Mission in `shared.lua` with sub-tasks
+3. Create custom Tasks
+    - Define your Task on the client
+    - Define your Task on the server
+    - Add your Task to the Mission or any CompositeTask inside the Mission
 
 resources/  
 ├── [missions/](https://github.com/noobsystems/missions)  
