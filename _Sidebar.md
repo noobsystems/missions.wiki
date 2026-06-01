@@ -7,4 +7,7 @@
         - [TaskDispatcher]()
         - [ParallelTaskStarter]()
     - [Concrete task](https://github.com/noobsystems/missions/wiki/Concrete-task)
+        - [defaults]()
+        - [Create a custom Task]()
 - [Equipment]()
+- [Reward]()
