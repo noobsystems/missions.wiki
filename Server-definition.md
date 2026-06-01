@@ -1,3 +1,5 @@
+Create a new file inside the `server/` dictionary, e.g. `YourTask.lua`
+
 ```lua
 -- server/YourTask.lua
 local Task <const> = missions.require("tasks/Task")
