@@ -1,6 +1,6 @@
 A Task represents a single action to be executed by the player (e.g. driving to a location).
 
-**To create a custom Task, you have to create new classes extending the Task definition provided by the API for the [client](https://github.com/noobsystems/missions/wiki/Client-definition) and [server](https://github.com/noobsystems/missions/wiki/Server-definition).**
+### To create a custom Task, you have to create new classes extending the Task definition provided by the API for the [client](https://github.com/noobsystems/missions/wiki/Client-definition) and [server](https://github.com/noobsystems/missions/wiki/Server-definition).
 
 After you defined your Task, you can create a new instance of it and pass it as a sub-task to, for example, your [`Mission`](https://github.com/noobsystems/missions/wiki/Mission) or any other [`CompositeTask`](https://github.com/noobsystems/missions/wiki/Higher%E2%80%90level-task).
 
