@@ -1,58 +1,40 @@
-A task represents a concrete single action to be executed by the player (e.g. driving to a location).
+A Task represents a single action to be executed by the player (e.g. driving to a location).
 
-To create such a Task, you have to extend the Task definition provided by the API on the client and/or server like shown below.
+**To create a custom Task, you have to create new classes extending the Task definition provided by the API for the [client](https://github.com/noobsystems/missions/wiki/Client-definition) and [server](https://github.com/noobsystems/missions/wiki/Server-definition).**
 
-```lua
--- client/YourTask.lua
-local Task <const> = missions.require("tasks/Task")
-local YourTask = lib.class("YourTask", Task)
-
-function YourTask:constructor(data)
-    data = data or {}
-    self:super(data)
-    self.coords = data.coords -- example for reading own parameters
-    
-    -- ... (your code to be executed on task creation on client or server)
-    
-    self:addHook("complete", function(session)
-    end)
-    
-    self:complete()
-end
-
-function YourTask:validate()
-end
-```
-
-```lua
--- server/YourTask.lua
-local Task <const> = missions.require("tasks/Task")
-local YourTask = lib.class("YourTask", Task)
-
-function YourTask:constructor(data)
-    data = data or {}
-    self:super(data)
-    self.coords = data.coords -- example for reading own parameters
-    
-    -- ... (your code to be executed on task creation on client or server)
-    
-    self:addHook("complete", function(session)
-    end)
-end
-
-function YourTask:validate()
-end
-```
-
-After you defined your task, you can create a new instance of it and, for example, pass it to your mission.
+After you defined your Task, you can create a new instance of it and pass it as a sub-task to, for example, your [`Mission`](https://github.com/noobsystems/missions/wiki/Mission) or any other [`CompositeTask`](https://github.com/noobsystems/missions/wiki/Higher%E2%80%90level-task).
 
 ```lua
 -- shared.lua
+local Mission <const> = missions.require("Mission")
+local TaskRepeater <const> = missions.require("tasks/TaskRepeater")
+
+-- require your task (lib.context points to the client/server dictionary)
 local YourTask <const> = require(lib.context .. "/YourTask")
 
-YourTask:new(data)
-    :withEquipment(equipment)
-    :withRewards(rewards)
+Mission:new({
+    name = "Your Mission",
+    tasks = {
+        TaskRepeater:new({
+            count = 3,
+            tasks = {
+                
+                -- You can use your Task inside any CompositeTask
+                -- In this example your Task gets executed for three times
+                YourTask:new(data)
+                    :withEquipment(equipment)
+                    :withRewards(rewards)
+                
+            }
+        }),
+        
+        YourTask:new({
+            description = "Execute YourTask one last time",
+            coords = vec3(x, y, z)
+        })
+        
+    }
+})
 ```
 * data: `table`
     * description?: `string`
@@ -60,4 +42,4 @@ YourTask:new(data)
 * equipment: [`Equipment[]`](#)
 * rewards: [`Rewards[]`](#)
 
-Return: instance of [`YourTask`](#) extends [`Task`](#)
+Return: instance of `YourTask` extends [`Task`](https://github.com/noobsystems/missions/wiki/Task)
