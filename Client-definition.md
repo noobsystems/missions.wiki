@@ -43,7 +43,7 @@ Use hooks to execute actions at specific events of a Task, e.g. removing things 
 ```lua
 Task#addHook(event, payload)
 ```
-* event: `string`
+* event: `string` built-in events: "start", "complete", "cancel" or "end", you can also use your own events
 * payload: `function(...)`
     * ...?: `any` optional additional arguments (only relevant when using custom hooks)
 
