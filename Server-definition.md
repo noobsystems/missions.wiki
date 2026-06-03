@@ -57,7 +57,7 @@ Task#addHook(event, payload)
 ```
 * event: `string` built-in events: "start", "complete", "cancel" or "end", you can also use your own events
 * payload: `function(session, ...)`
-    * session: [`Session`](https://)
+    * session: [`Session`](https://github.com/noobsystems/missions/wiki/Session)
     * ...?: `any` optional additional arguments (only relevant when using custom hooks)
 
 In addition to the default hooks, you can also add hooks for your own events. Here's how to trigger events:
@@ -65,7 +65,7 @@ In addition to the default hooks, you can also add hooks for your own events. He
 Task#emit(event, session, ...)
 ```
 * event: `string`
-* session: [`Session`](https://) the Session to trigger the event for
+* session: [`Session`](https://github.com/noobsystems/missions/wiki/Session) the Session to trigger the event for
 * ...?: `any` optional additional arguments to pass to the hooks
 
 
@@ -74,7 +74,7 @@ When you're certain the player has completed all required steps, call `self:comp
 ```lua
 Task#complete(session)
 ```
-* session: [`Session`](https://) the Session associated to the task to be completed
+* session: [`Session`](https://github.com/noobsystems/missions/wiki/Session) the Session associated to the task to be completed
 
 
 ### Task#cancel()
@@ -82,4 +82,4 @@ When you want to abort a running task, call `self:cancel()`. This cancels the ta
 ```lua
 Task#cancel(session)
 ```
-* session: [`Session`](https://) the Session associated to the task to be cancelled
+* session: [`Session`](https://github.com/noobsystems/missions/wiki/Session) the Session associated to the task to be cancelled
