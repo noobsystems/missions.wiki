@@ -43,7 +43,7 @@ Session#addHook(task, event, payload)
 
 ### Session#modifyReward
 This function allows you to dynamically edit the amount of a reward that is specified for a task.
-For example, you could use this to decrease the amount of money a player gets in case the pizza was delivered too late.
+For example, for a pizza delivery job, you could use this to decrease the amount of cash a player gets in case the pizza was delivered too late.
 
 ```lua
 Session#modifyReward(task, reward, itemName?, amount, reason)
