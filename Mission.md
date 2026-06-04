@@ -26,7 +26,7 @@ Mission:new(data)
 * rewards?: [`Reward[]`](https://)
 * equipment?: [`Equipment[]`](https://)
 
-Returns: instance of `Mission` extends [CompositeTask](), [Task]()
+Returns: instance of `Mission` extends [`CompositeTask`](), [`Task`]()
 
 ### Manually starting missions
 If you don’t want to use the built-in npc for starting and canceling missions, you can also start and cancel missions manually. To do this, store the mission in a global variable and call the `start()` or `cancel()` function on your mission instance in a client-side-only file:
