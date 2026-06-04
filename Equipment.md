@@ -1,4 +1,4 @@
-Equipment is granted to all players inside the current Session (or only its leader) on the start of a Task, including CompositeTasks and Missions. If the Task is ending, the Equipment gets removed from the equiped players automatically. If the Equipment isn't `consumable` but cannot be removed from the players, they don't receive a [`Reward`]() for the affected Task.
+Equipment is granted to all players inside the current Session (or only its leader) on the start of a Task, including CompositeTasks and Missions. If the Task is ending, the Equipment gets removed from the equiped players automatically. If the Equipment isn't `consumable` but cannot be removed from the players, they don't receive a [`Reward`](https://github.com/noobsystems/missions/wiki/Reward) for the affected Task.
 
 You can define the Equipment for a Task when constructing it. Make sure to specify only one Equipment element for each type of Equipment, otherwise they will be overwritten.
 ```lua
