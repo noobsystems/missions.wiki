@@ -13,8 +13,7 @@
     - [Define your Task on the server](https://github.com/noobsystems/missions/wiki/Server-definition)
 
 
-## fxmanifest.lua
-
+### fxmanifest.lua
 ```lua
 fx_version 'cerulean'
 game 'gta5'
