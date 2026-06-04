@@ -38,7 +38,7 @@ Session#addHook(task, event, payload)
 * task: the id of the task the hook should be associated to
 * event: built-in events: "start", "complete", "cancel" or "end", you can also use your own events
 * payload: function(session, ...)
-    * session: [`Session`](https://)
+    * session: [`Session`](https://github.com/noobsystems/missions/wiki/Session)
     * ...?: `any` optional additional arguments (only relevant when using custom hooks)
 
 ### Session#modifyReward
