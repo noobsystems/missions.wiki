@@ -10,9 +10,9 @@ To create your own Mission, you first need to set up your own script. This wiki 
 resources/  
 ├── [missions/](https://github.com/noobsystems/missions)  
 └── your-script/  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── client/  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── server/  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [shared.lua](#)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [client/](https://github.com/noobsystems/missions/wiki/Client-definition)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [server/](https://github.com/noobsystems/missions/wiki/Server-definition)  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;├── [shared.lua](https://github.com/noobsystems/missions/wiki/Mission)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;└── [fxmanifest.lua](#fxmanifestlua)  
 
 
