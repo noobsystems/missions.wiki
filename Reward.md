@@ -26,7 +26,7 @@ Item:new(data)
 
 ### Items
 
-Rewards of type `Items` allow you to give multiple items to the players in a Session by specifying an array of [`Item`](#item) equipments.
+Rewards of type `Items` allow you to give multiple items to the players in a Session by specifying an array of [`Item`](#item) rewards.
 
 ```lua
 local Items <const> = missions.require("rewards/Items")
