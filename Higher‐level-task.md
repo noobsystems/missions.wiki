@@ -13,8 +13,8 @@ CompositeTask:new(data)
 * data: `table`
     * tasks: [`Task[]`](https://github.com/noobsystems/missions/wiki/Task)
     * description?: `string`
-* equipment: [`Equipment[]`](#)
-* rewards: [`Rewards[]`](#)
+* equipment: [`Equipment[]`](https://github.com/noobsystems/missions/wiki/Equipment)
+* rewards: [`Rewards[]`](https://github.com/noobsystems/missions/wiki/Reward)
 
 Return: instance of [`CompositeTask`](#CompositeTask) extends [`Task`](https://github.com/noobsystems/missions/wiki/Task)
 
@@ -33,8 +33,8 @@ TaskRepeater:new(data)
     * tasks: [`Task[]`](https://github.com/noobsystems/missions/wiki/Task)
     * count?: `number`
     * description?: `string`
-* equipment: [`Equipment[]`](#)
-* rewards: [`Rewards[]`](#)
+* equipment: [`Equipment[]`](https://github.com/noobsystems/missions/wiki/Equipment)
+* rewards: [`Rewards[]`](https://github.com/noobsystems/missions/wiki/Reward)
 
 Return: instance of [`TaskRepeater`](#TaskRepeater) extends [`CompositeTask`](#CompositeTask), [`Task`](https://github.com/noobsystems/missions/wiki/Task)
 
@@ -53,8 +53,8 @@ TaskDispatcher:new(data)
 * data: `table`
     * tasks: [`Task[]`](https://github.com/noobsystems/missions/wiki/Task)
     * description?: `string`
-* equipment: [`Equipment[]`](#)
-* rewards: [`Rewards[]`](#)
+* equipment: [`Equipment[]`](https://github.com/noobsystems/missions/wiki/Equipment)
+* rewards: [`Rewards[]`](https://github.com/noobsystems/missions/wiki/Reward)
 
 Return: instance of [`TaskDispatcher`](#TaskDispatcher) extends [`CompositeTask`](#CompositeTask), [`Task`](https://github.com/noobsystems/missions/wiki/Task)
 
@@ -72,7 +72,7 @@ ParallelTaskStarter:new(data)
 * data: `table`
     * tasks: [`Task[]`](https://github.com/noobsystems/missions/wiki/Task)
     * description?: `string`
-* equipment: [`Equipment[]`](#)
-* rewards: [`Rewards[]`](#)
+* equipment: [`Equipment[]`](https://github.com/noobsystems/missions/wiki/Equipment)
+* rewards: [`Rewards[]`](https://github.com/noobsystems/missions/wiki/Reward)
 
 Return: instance of [`ParallelTaskStarter`](#ParallelTaskStarter) extends [`CompositeTask`](#CompositeTask), [`Task`](https://github.com/noobsystems/missions/wiki/Task)
