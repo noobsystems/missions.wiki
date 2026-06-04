@@ -18,7 +18,6 @@ The following Equipment types are available:
 
 ```lua
 local Item <const> = missions.require("equipment/Item")
-
 Item:new(data)
 ```
 * data: `table`
@@ -33,7 +32,6 @@ Equipment of type `Items` allow you to give multiple items to the players in a S
 
 ```lua
 local Items <const> = missions.require("equipment/Items")
-
 Items:new(items)
 ```
 * items: [`Item[]`](#item)
@@ -59,7 +57,6 @@ When a vehicle spawns, the session leader is teleported to the driver's seat. To
 
 ```lua
 local Vehicle <const> = missions.require("equipment/Vehicle")
-
 Vehicle:new(data)
 ```
 * data: `table`
