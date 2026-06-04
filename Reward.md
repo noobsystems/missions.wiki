@@ -1,4 +1,5 @@
 Rewards are granted to all players inside the current Session on the completion of a Task, including CompositeTasks and Missions.
+You can also dynamically adapt the amount of the individual rewards one should get by using (`Session#modifyReward`](https://github.com/noobsystems/missions/wiki/Session#sessionmodifyreward)
 
 You can define the Rewards for a Task when constructing it. Make sure to specify only one Reward element for each type of Reward, otherwise they will be overwritten.
 ```lua
