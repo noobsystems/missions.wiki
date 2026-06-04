@@ -3,7 +3,7 @@ Therefore, every mission has an associated session.
 The only way to access a session is by using any of the [built-in server-side hooks](https://github.com/noobsystems/missions/wiki/Server-definition#taskaddhook) in a concrete task implementation.
 
 ### Adding team mates
-To add a team mate to a session, you have to execute `missions.addTeamMate` (server-side only) before the mission is actually started (which is usually done by interacting iwth an NPC).
+To add a team mate to a session, you have to execute `missions.addTeamMate` (server-side only) before the mission is actually started (which is usually done by interacting with an NPC).
 
 ```lua
 missions.addTeamMate(player, teamMate)
