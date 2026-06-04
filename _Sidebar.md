@@ -1,4 +1,4 @@
-- [Getting Started](https://github.com/noobsystems/missions/wiki/Getting-started)
+- [Getting started](https://github.com/noobsystems/missions/wiki/Getting-started)
 - [Mission](https://github.com/noobsystems/missions/wiki/Mission)
 - [Task](https://github.com/noobsystems/missions/wiki/Task)
     - [Higher-level task](https://github.com/noobsystems/missions/wiki/Higher%E2%80%90level-task)
