@@ -2,9 +2,7 @@ Welcome to the official documentation of the missions script.
 
 In this wiki, we will guide you through everything you need to know about the missions framework.
 
-### What you'll find in this wiki
-
-- How you can create your own missions for your fivem server
+### You'll find a guide on how to create your own Missions for your FiveM Server
 
 ### Still need help?
 
