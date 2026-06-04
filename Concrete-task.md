@@ -39,7 +39,7 @@ Mission:new({
 * data: `table`
     * description?: `string`
     * ... (your own parameters)
-* equipment: [`Equipment[]`](#)
-* rewards: [`Rewards[]`](#)
+* equipment: [`Equipment[]`](https://github.com/noobsystems/missions/wiki/Equipment)
+* rewards: [`Rewards[]`](https://github.com/noobsystems/missions/wiki/Reward)
 
 Return: instance of `YourTask` extends [`Task`](https://github.com/noobsystems/missions/wiki/Task)
